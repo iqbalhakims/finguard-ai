@@ -3,5 +3,5 @@
 mlflow==3.18.0
 pyarrow==26.0.1
 matplotlib==3.11.2
-httpx==0.28.1
+httpx==0.29.0
 pytest==9.2.0
